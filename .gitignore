@@ -1,0 +1,82 @@
+# =========================================
+# .gitignore pour projet VHDL
+# (GHDL, ModelSim/Questa, Vivado, Quartus)
+# =========================================
+
+# ---------- GHDL ----------
+*.o
+*.cf
+*.lst
+work-obj*.cf
+e~*.o
+
+# ---------- Simulation / waveforms ----------
+*.vcd
+*.ghw
+*.fst
+*.wlf
+*.vstf
+wlf*
+transcript
+vsim.wlf
+vsim_stacktrace.vstf
+
+# ---------- ModelSim / QuestaSim ----------
+work/
+modelsim.ini
+*.mpf.bak
+*.cr.mti
+
+# ---------- Xilinx Vivado ----------
+*.jou
+*.log
+*.str
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.gen/
+.Xil/
+*.backup.*
+webtalk*
+usage_statistics_webtalk.*
+vivado*.zip
+xsim.dir/
+*.wdb
+*.pb
+
+# ---------- Intel / Altera Quartus ----------
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+.qsys_edit/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.done
+*.qarlog
+*.sld
+PLLJ_PLLSPE_INFO.txt
+
+# ---------- Fichiers générés (bitstreams, etc.) ----------
+*.bit
+*.bin
+*.sof
+*.pof
+*.jic
+*.mcs
+*.prm
+
+# ---------- Éditeurs / OS ----------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
